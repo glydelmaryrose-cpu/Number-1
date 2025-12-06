@@ -9,14 +9,15 @@ public class number1
 {
     public static void main(String [] args){
     
-        Scanner sc = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         int num;
         
         do{
             System.out.print("Enter a number (1-100): ");
-            num = sc.nextInt();
+            num = scanner.nextInt();
         } while (num < 1 || num > 100);
         
-        System.out.println("You entered: " + num);
+        System.out.println("You entered a valid number: " + num);
+        scanner.close();
     }
 }
